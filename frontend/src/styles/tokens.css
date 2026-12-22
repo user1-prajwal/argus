@@ -1,0 +1,74 @@
+/**
+ * ARGUS Fleet Operations Console — design tokens.
+ *
+ * Palette grounded in instrumented ops displays (ATC, mission control):
+ * a deep slate base rather than pure black (softer over a long watch),
+ * hairline structure, and color reserved strictly for status semantics
+ * — never decoration. See the design plan in this session for the full
+ * rationale.
+ */
+
+:root {
+  /* Surface */
+  --bg-void: #0b0f14;
+  --bg-panel: #131920;
+  --bg-panel-raised: #1b222b;
+  --bg-panel-hover: #212a34;
+  --line: #2a333d;
+  --line-strong: #3a4552;
+
+  /* Text */
+  --text-primary: #e4e9ee;
+  --text-secondary: #a8b4c0;
+  --text-muted: #7c8a99;
+  --text-faint: #4d5966;
+
+  /* Signal / interactive */
+  --accent-cyan: #4fd1e8;
+  --accent-cyan-dim: rgba(79, 209, 232, 0.16);
+  --accent-cyan-line: rgba(79, 209, 232, 0.45);
+
+  /* Status semantics — used identically everywhere a status appears */
+  --status-executing: #4fd1e8;
+  --status-returning: #e8a94f;
+  --status-idle: #5c6b7a;
+  --status-charging: #9b7fe8;
+  --status-completed: #4fe88a;
+  --status-failed: #e85c4f;
+  --status-pending: #7c8a99;
+  --status-assigned: #e8d34f;
+  --status-in-progress: #4fd1e8;
+  --status-cancelled: #4d5966;
+  --status-online: #4fe88a;
+  --status-offline: #4d5966;
+
+  /* Priority */
+  --priority-low: #5c6b7a;
+  --priority-medium: #4fd1e8;
+  --priority-high: #e8a94f;
+  --priority-critical: #e85c4f;
+
+  /* Type */
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  --radius-sm: 3px;
+  --radius-md: 5px;
+
+  --header-height: 56px;
+  --control-bar-height: 84px;
+}
+
+@media (prefers-color-scheme: light) {
+  /* This console is intentionally dark-only — an operational display
+     read over long shifts under variable ambient light is a case where
+     a fixed dark theme beats following OS preference. */
+}
